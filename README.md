@@ -1,16 +1,25 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="header" />
+  <img src="./assets/night-city.svg" width="100%" alt="night-city" />
+  <img src="./assets/after-hours.svg" width="100%" alt="after-hours" />
+  <img src="./assets/built-with.svg" width="100%" alt="built-with" />
+  <img src="./assets/skyline-landmarks.svg" width="100%" alt="skyline-landmarks" />
+</p>
 
-<!--
-**senthamizh-selvi2004/senthamizh-selvi2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://github.com/senthamizh-selvi2004/senthamizh-selvi2004"><img src="./assets/senthamizh-selvi2004.svg" width="49%" alt="senthamizh-selvi2004" /></a>
+  <a href="https://github.com/senthamizh-selvi2004/paradise-nursery"><img src="./assets/paradise-nursery.svg" width="49%" alt="paradise-nursery" /></a>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://github.com/senthamizh-selvi2004/medque"><img src="./assets/medque.svg" width="49%" alt="medque" /></a>
+  <a href="https://github.com/senthamizh-selvi2004/SIH"><img src="./assets/SIH.svg" width="49%" alt="SIH" /></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="./assets/find-me-downtown.svg" width="100%" alt="find-me-downtown" />
+  <a href="https://github.com/senthamizh-selvi2004"><img src="./assets/github.svg" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/senthamizhselvi-s-9b4854415"><img src="./assets/linkedin.svg" alt="LinkedIn" /></a>
+</p>
+
+<p align="center">senthamizh-selvi2004 · Night city</p>

@@ -1,0 +1,26 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='304' height='105' viewBox='0 0 304 105'>
+  <defs>
+    <linearGradient id='s' x1='0' y1='0' x2='0' y2='1'>
+      <stop offset='0' stop-color='#060211'/>
+      <stop offset='1' stop-color='#3b125c'/>
+    </linearGradient>
+    <radialGradient id='g'>
+      <stop offset='.5' stop-color='#fff8c6'/>
+      <stop offset='1' stop-color='#fff8c6' stop-opacity='0'/>
+    </radialGradient>
+    <clipPath id='c'>
+      <rect width='304' height='105' rx='28'/>
+    </clipPath>
+  </defs>
+  <g clip-path='url(#c)'>
+    <rect width='304' height='105' fill='url(#s)'/>
+    <rect x='17' y='17' width='270' height='71' rx='15' fill='#08031a' stroke='#48d8c4' stroke-width='3'/>
+    <text x='98' y='64' font-size='32' fill='#48d8c4' font-weight='800' letter-spacing='0' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>GitHub</text>
+  </g>
+  <circle r='10' fill='#f4405f' opacity='0.3'>
+    <animateMotion dur='4s' repeatCount='indefinite' path='M31.0 17.0h242.0q14 0 14 14v43.0q0 14-14 14h-242.0q-14 0-14-14v-43.0q0-14 14-14z'/>
+  </circle>
+  <circle r='4' fill='#f4405f' opacity='1'>
+    <animateMotion dur='4s' repeatCount='indefinite' path='M31.0 17.0h242.0q14 0 14 14v43.0q0 14-14 14h-242.0q-14 0-14-14v-43.0q0-14 14-14z'/>
+  </circle>
+</svg>
